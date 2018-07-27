@@ -20,10 +20,10 @@ tprofiler.log文件格式说明:
 <code>
 java -cp tprofiler.jar com.taobao.profile.analysis.SamplerLogAnalysis d:/tsampler.log d:/method.log d:/thread.log
 </code>
-会生成method.log和thread.log
+,会生成method.log和thread.log
 
 method.log文件格式说明:
-
+<blockquote>
 方法信息 采样过程中方法出现次数
 
 org.quartz.simpl.SimpleThreadPool.getNextRunnable(SimpleThreadPool.java:428)	19728
@@ -33,9 +33,9 @@ org.quartz.simpl.SimpleThreadPool$WorkerThread.run(SimpleThreadPool.java:518)	19
 org.quartz.simpl.SimpleThreadPool.access$000(SimpleThreadPool.java:47)	19728
 
 org.apache.mina.util.NamePreservingRunnable.run(NamePreservingRunnable.java:51)	17558
-
+</blockquote>
 thread.log文件格式说明:
-
+<blockquote>
 线程信息 采样过程中线程出现次数
 
 56	DefaultQuartzScheduler_Worker-3	TIMED_WAITING	661
@@ -43,22 +43,26 @@ thread.log文件格式说明:
 55	DefaultQuartzScheduler_Worker-2	TIMED_WAITING	661
 
 60	DefaultQuartzScheduler_Worker-7	TIMED_WAITING	661
-
+</blockquote>
 分析profiler log命令:
- java -cp tprofiler.jar com.taobao.profile.analysis.ProfilerLogAnalysis d:/tprofiler.log d:/tmethod.log d:/topmethod.log d:/topobject.log,会生成topmethod.log和topobject.log
+<code>
+ java -cp tprofiler.jar com.taobao.profile.analysis.ProfilerLogAnalysis d:/tprofiler.log d:/tmethod.log d:/topmethod.log d:/topobject.log
+</code>
+,会生成topmethod.log和topobject.log
 
 topmethod.log文件格式说明:
-
+<blockquote>
 方法信息 执行次数 平均执行时间 全部执行时间
 
 org/apache/velocity/runtime/parser/node/ASTBlock:render:74	38954	28	1101570
 
 org/apache/velocity/runtime/parser/node/SimpleNode:render:338	39202	21	820064
-
+</blockquote>
 topobject.log文件格式说明:
-
+<blockquote>
 方法信息 执行次数 平均执行时间 全部执行时间
 
 sketch/compile/parser/node/PropertyExecutor:<init>:32	573	1	636
 
 sketch/util/introspection/UberspectImpl:<init>:282	34	7	241
+</blockquote>
