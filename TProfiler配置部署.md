@@ -68,14 +68,17 @@ endProfTime时间到了后才会输出tmethod.log(因为在这个时间之前有
 <code>
 java -cp tprofiler.jar com.taobao.profile.client.TProfilerClient 10.232.*.* 端口号 status
 </code>
+
 远程开始操作:
 <code>
 java -cp tprofiler.jar com.taobao.profile.client.TProfilerClient 10.232.*.* 端口号 start
 </code>
+
 远程停止操作:
 <code>
 java -cp tprofiler.jar com.taobao.profile.client.TProfilerClient 10.232.*.* 端口号 stop
 </code>
+
 远程刷出方法数据:
 <code>
 java -cp tprofiler.jar com.taobao.profile.client.TProfilerClient 10.232.*.* 端口号 flushmethod
